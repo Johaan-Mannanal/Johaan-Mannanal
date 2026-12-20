@@ -12,24 +12,20 @@ Open to **Summer 2027 internships**, research, and project teams.
 - I connect school sign-in and coursework imports to lesson delivery over iMessage, and test onboarding and recovery on real accounts and devices.
 - I prepared and tested product demos for investor meetings and YC interview preparation, coordinating integration and release readiness with the team.
 
-### VITAL at Purdue: Leadership
+## VITAL at Purdue
 
 **Chief Innovation Officer · Appointed December 2026**
 
-- My remit covers technology strategy, emerging technology, and research priorities, including oversight of the Research and Technical Development directors.
-
-### VITAL at Purdue: Research
+- My role is to guide technology strategy and research priorities, evaluate emerging technologies, and oversee the directors of Research and Technical Development.
 
 **AI Stroke Detection Researcher · September 2026 to present**
 
-- Completed 400 title-and-abstract screening decisions in Covidence and contributed to the semester report.
-- On a five-person team, I helped plan a comparison of existing stroke-imaging models on conventional and low-field MRI. Model access is still pending.
+- I managed screening for 400 titles and abstracts in Covidence and contributed to the semester report.
+- Our five-person team is designing a study of how well existing tools detect and measure stroke lesions on MRI. Model access is still pending.
 
-### VITAL at Purdue: Consulting
+**Strategy Consulting Project Member · September to December 2026**
 
-**Consulting Project Member · Fall 2026 project**
-
-- On a separate six-person team for Vantro Research, I authored a six-country medicine reference-pricing analysis and presented it at the December client handoff.
+- On a separate six-person team for Vantro, I mapped medicine reference pricing across six countries and presented my findings at the December client handoff.
 
 ## Previous experience: Midnight
 
@@ -57,9 +53,9 @@ Open to **Summer 2027 internships**, research, and project teams.
 - **Data and simulation:** Python, pandas, and scikit-learn for ML and analysis; FastAPI, Three.js, and MuJoCo on Kamino.
 - **Testing and deployment:** Git, Docker, pytest, Playwright, Vitest, and Vercel.
 
-## Talks
+## AI Education & Content
 
-- I gave a Purdue talk on AI and started publishing explainers and lecture clips in December 2026. The full talk reached 172,000+ YouTube views that month. [Watch on YouTube](https://www.youtube.com/@johaanjm).
+I started publishing AI explainers and lecture clips in December 2026. My videos reached 1.28M+ combined views across YouTube, Instagram, and TikTok, including 172K+ on YouTube for my Purdue talk, [AI Singularity: It's Already Here](https://www.youtube.com/watch?v=S4IBn1k-IBc).
 
 ## Connect With Me
 
