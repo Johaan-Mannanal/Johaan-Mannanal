@@ -1,29 +1,35 @@
 # Hi, I'm Johaan
 
-I'm a Data Science student at Purdue University (Class of 2029) and Co-founder & Technical Lead at [School AI](https://fschoolai.com/). I build learning tools, and I've also worked on robot simulation, local-first software, and applied ML.
+I'm a Data Science student at Purdue University (Class of 2029) and Co-founder & Technical Lead at [FschoolAI](https://fschoolai.com/). I build learning tools, and I've also worked on robot simulation, local-first software, and applied ML.
 
 Open to **Summer 2027 internships**, research, and project teams.
 
-## School AI
+## FschoolAI
 
 **Co-founder & Technical Lead · November 2026 to present**
 
 - I lead engineering for a messaging-first tutor that turns students' coursework into prep videos, live voice-and-whiteboard lessons, and follow-up practice based on session recaps.
-- I connect school sign-in, academic imports, quotes, and lesson delivery over text, and test critical flows on real accounts and devices.
+- I connect school sign-in and coursework imports to lesson delivery over iMessage, and test onboarding and recovery on real accounts and devices.
 - I prepared and tested product demos for investor meetings and YC interview preparation, coordinating integration and release readiness with the team.
+
+### VITAL at Purdue: Leadership
+
+**Chief Innovation Officer · Appointed December 2026**
+
+- My remit covers technology strategy, emerging technology, and research priorities, including oversight of the Research and Technical Development directors.
 
 ### VITAL at Purdue: Research
 
 **AI Stroke Detection Researcher · September 2026 to present**
 
-- On a five-person team, I helped plan how to evaluate existing stroke-imaging models for lesion detection and measurement, contacted vendors about access and export formats, and managed assigned title-and-abstract screening.
-- The comparison remains in feasibility and study design. Model access, the dataset, and evaluation on conventional versus low-field MRI are still under discussion.
+- Completed 400 title-and-abstract screening decisions in Covidence and contributed to the semester report.
+- On a five-person team, I helped plan a comparison of existing stroke-imaging models on conventional and low-field MRI. Model access is still pending.
 
 ### VITAL at Purdue: Consulting
 
 **Consulting Project Member · Fall 2026 project**
 
-- On a separate six-person team for Vantro Research, I authored a six-country analysis of how drug reference-pricing rules affect market entry and launch sequencing. I also contributed to customer segmentation, company shortlists, and competitor benchmarking.
+- On a separate six-person team for Vantro Research, I authored a six-country medicine reference-pricing analysis and presented it at the December client handoff.
 
 ## Previous experience: Midnight
 
@@ -47,12 +53,16 @@ Open to **Summer 2027 internships**, research, and project teams.
 
 ## Tools I use
 
-- **Learning products:** TypeScript and React at School AI; Next.js and Supabase on Midnight; React Native and Expo on Snap-a-Mistake.
+- **Learning products:** TypeScript and React at FschoolAI; Next.js and Supabase on Midnight; React Native and Expo on Snap-a-Mistake.
 - **Data and simulation:** Python, pandas, and scikit-learn for ML and analysis; FastAPI, Three.js, and MuJoCo on Kamino.
 - **Testing and deployment:** Git, Docker, pytest, Playwright, Vitest, and Vercel.
+
+## Talks
+
+- I gave a Purdue talk on AI and started publishing explainers and lecture clips in December 2026. The full talk reached 172,000+ YouTube views that month. [Watch on YouTube](https://www.youtube.com/@johaanjm).
 
 ## Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/mannanal](https://www.linkedin.com/in/mannanal/)
-- **Email:** [jmannana@purdue.edu](mailto:jmannana@purdue.edu)
+- **Email:** [johaan.joseph@proton.me](mailto:johaan.joseph@proton.me)
 - **Portfolio:** [johaan.dev](https://johaan.dev/)
